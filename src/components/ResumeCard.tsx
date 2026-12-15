@@ -118,10 +118,10 @@ export function ResumeCard() {
           </h3>
 
           <ul className="space-y-4 text-zinc-300">
-            <li>🚀 +5 anos de experiência com desenvolvimento web</li>
-            <li>⚛️ Next.js, Node.js, React Native e Expo</li>
-            <li>📱 Plataformas web, banco de dados e app mobile</li>
+            <li>⚛️ Next.js, Node.js, React Native, Expo, AWS & Banco dados relacional</li>
+            <li>☀️ Tenho gostado de dividir a tarde entre encontrar amigos e trabalhar, as vezes as duas coisas juntas</li>
             <li>🧠 Código limpo, arquitetura e performance</li>
+            <li>📱 Desenvolvimento de plataformas web (ERPs, Gerenciadores de projetos e horários), gerenciamento de banco de dados e app mobile (Expo & React Native)</li>
           </ul>
         </div>
       </div>

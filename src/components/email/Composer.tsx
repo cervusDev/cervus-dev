@@ -77,11 +77,11 @@ export function EmailComposer() {
   return (
     <Dialog.Root open={isOpen} onOpenChange={setIsOpen}>
       {/* TRIGGER */}
-      <Dialog.Trigger asChild>
+      {/* <Dialog.Trigger asChild>
         <button className="rounded-lg bg-orange-400 px-5 py-3 font-extrabold text-white transition-colors hover:bg-orange-500">
           ME ENVIE UMA PROPOSTA
         </button>
-      </Dialog.Trigger>
+      </Dialog.Trigger> */}
 
       <Dialog.Portal>
         <Dialog.Overlay className="fixed inset-0 bg-black/40 backdrop-blur-sm" />

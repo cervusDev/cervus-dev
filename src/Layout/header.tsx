@@ -13,7 +13,7 @@ function Header() {
       {/* Top bar */}
       <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
         <div className="text-orange-500 text-2xl font-bold ml-[16px] neon-text-purple">
-          <NavLink to="/">Cervera</NavLink>
+          <NavLink to="/">cervus.yml</NavLink>
         </div>
 
         {/* Desktop nav */}
@@ -22,7 +22,7 @@ function Header() {
             to="/portifolio"
             className="hover:text-orange-500 transition-colors"
           >
-            Portifólio
+            portifolio.rb
           </NavLink>
           {/* <NavLink
             to="/aplicativos"
@@ -36,12 +36,12 @@ function Header() {
           >
             Artigos
           </div> */}
-          <NavLink
+          {/* <NavLink
             to="/contato"
             className="hover:text-orange-500 transition-colors"
           >
             Contato
-          </NavLink>
+          </NavLink> */}
         </nav>
 
         {/* Mobile trigger */}

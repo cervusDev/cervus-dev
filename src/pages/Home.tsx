@@ -21,17 +21,17 @@ export default function Home() {
           className="space-y-6"
         >
           <span className="inline-block rounded-full bg-emerald-500/10 text-orange-400 px-4 py-1 text-sm">
-            Desenvolvedor Full Stack / AWS
+            Projetos Full Stack / AWS e outras invenções
           </span>
 
           <h1 className="text-4xl md:text-6xl font-bold leading-tight">
             Olá, eu sou{" "}
-            <span className="text-orange-400">Gustavo Henrique</span>
+            <span className="text-orange-400">cervusdev.yml</span>
           </h1>
 
           <p className="text-zinc-400 text-lg max-w-xl">
-            Desenvolvedor especializado em desenvolvimento de aplicações
-            escaláveis e performáticas.
+            Um momento para riscar a linha do tempo
+            sem confiança alguma de que algo de útil vá sair disso, mas realizar pelo exercicio do fazer e saber o que fazer, sem muito controle.
           </p>
           <EmailComposer />
         </motion.div>
